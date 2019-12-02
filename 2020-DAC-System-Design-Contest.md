@@ -20,7 +20,7 @@ The contest is open to both industry and academia.
 ### Target Platform
 
 ### Training Dataset:
-Please click this link to download training dataset.
+Please click this link to download training dataset: TBD
 
 The 2020 contest will use the [Ultra 96 v2](http://zedboard.org/product/ultra96-v2-development-board) development board.
 
@@ -28,6 +28,10 @@ The 2020 contest will use the [Ultra 96 v2](http://zedboard.org/product/ultra96-
 Each team will submit their design once at the end of March, April and May, and results will be preliminary results will be posted each month.  This allows you to check that your solutions is working on our evaluation platform.  The final submission is due June 15, 2020. 
 
 Submission link to come.
+
+### Q&A Platform ###
+
+We will be using Piazza as a Q&A platform for the contest.  Sign up [using this link](piazza.com/dac_2018/winter2020/dacsdc2020).
 
 ### Design Resources
 * [2018 winners](https://github.com/xyzxinyizhang/2018-DAC-System-Design-Contest)
