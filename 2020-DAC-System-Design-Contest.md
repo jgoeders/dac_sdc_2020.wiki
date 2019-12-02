@@ -1,9 +1,9 @@
-Contest announcement:	November 2019
-Registration deadline:	January 15, 2020
-Host webinars	TBD (January 2020)
-Contest closes:	June 15, 2020
-Finalist Teams Announced: June 19, 2020
-Award presentation: DAC 2020, July 19-22, 2020.
+* Contest announcement:	November 2019
+* Registration deadline:	January 15, 2020
+* Host webinars	TBD (January 2020)
+* Contest closes:	June 15, 2020
+* Finalist Teams Announced: June 19, 2020
+* Award presentation: DAC 2020, July 19-22, 2020.
 
 ### Announcements
 TBD
