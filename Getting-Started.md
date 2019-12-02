@@ -1,10 +1,17 @@
-# Getting Started
-
 ## Setup PYNQ on your Ultra96 v2 board
 
   * Download the board image from http://www.pynq.io/board.html
   * Follow the instructions to image the SD card at https://pynq.readthedocs.io/en/latest/getting_started/pynq_image.html.  
   * Follow the instructions to setup and connect to the board at https://ultra96-pynq.readthedocs.io/en/latest/getting_started.html.
+
+
+***
+
+The remainder of this page has not been set up yet for the 2020 contest.
+
+***
+
+
 
 ## Usage
 The get started, users should clone the contest repo to their Ultra96 board:
