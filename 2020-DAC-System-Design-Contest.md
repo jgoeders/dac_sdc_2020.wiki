@@ -30,4 +30,4 @@ Each team will submit their design once at the end of March, April and May, and 
 Submission link to come.
 
 ### Design Resources
-* 2018 winners: [](https://github.com/xyzxinyizhang/2018-DAC-System-Design-Contest)
+* [2018 winners](https://github.com/xyzxinyizhang/2018-DAC-System-Design-Contest)
