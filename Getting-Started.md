@@ -7,7 +7,7 @@
 
 ***
 
-The remainder of this page has not been set up yet for the 2020 contest.
+**The remainder of this page has not been set up yet for the 2020 contest.**
 
 ***
 
